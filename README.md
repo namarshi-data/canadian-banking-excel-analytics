@@ -182,6 +182,6 @@ A workbook copy or walkthrough is available on request for an interview or techn
 **Namarshi Palit**
 Data Analyst focused on financial reporting, business intelligence, data quality and reconciliation.
 
-[GitHub](https://github.com/namarshi-data) · [LinkedIn](https://www.linkedin.com/in/namarshi-palit-1a9534186) · namarshi.palit.official@gmail.com
+[GitHub](https://github.com/namarshi-data) · [LinkedIn](https://www.linkedin.com/in/namarshi-palit-1a9534186) · [Email](mailto:namarshi.palit.official@gmail.com)
 
 *Independent project with no affiliation to a Canadian bank or financial institution. No real customer or confidential banking data is included.*
