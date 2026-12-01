@@ -1,34 +1,59 @@
 # Canadian Banking Analytics in Excel
 
-### Data quality, reconciliation, statistical analysis and executive reporting
+An Excel analytics workbook that transforms 10,766 rows of synthetic banking data into reconciled reporting tables, financial KPIs and branch-performance analysis using Power Query, PivotTables and the Analysis ToolPak.
 
-An end-to-end Excel portfolio project that transforms synthetic banking data into validated reporting tables, financial KPIs and management recommendations.
+**7 operational datasets · 43 duplicate rows removed · 26 reconciliation controls**
 
-**10,766 source rows · 7 operational datasets · 43 duplicate rows removed · 26 reconciliation controls**
+> Independent portfolio project using fictional Canadian banking data. Results describe the synthetic dataset, not a real bank. This repository contains documentation and screenshots; the full workbook is available on request.
 
-**Tools:** Microsoft Excel · Power Query · PivotTables · PivotCharts · Analysis ToolPak
+---
 
-> Independent portfolio demonstration using fictional Canadian banking data. Results describe the synthetic dataset, not a real bank. This repository contains documentation and screenshots; the workbook is available on request.
+## At a glance
 
-[Business problem](#business-problem) · [Data controls](#data-quality-and-reconciliation) · [Findings](#selected-findings) · [Statistical analysis](#statistical-analysis) · [Screenshots](#screenshots)
+Reliable reporting starts with knowing which records belong in the analysis and which require investigation.
 
-## Business problem
+| Area | Project summary |
+|---|---|
+| Business problem | Prepare reliable customer, account, transaction and branch data for financial and operational reporting. |
+| What I built | An Excel workflow covering profiling, cleaning, reconciliation, feature engineering, PivotTable analysis, statistical analysis and executive reporting. |
+| Validation results | 26 controls: 18 passed, five passed with documented adjustments, three controlled exceptions and zero failed. |
+| Tools | Microsoft Excel, Power Query, PivotTables, PivotCharts and Analysis ToolPak. |
+| Available evidence | Dashboard, reconciliation, executive-summary and analysis screenshots. Workbook walkthrough or copy available on request. |
 
-A banking analytics team needs reliable customer, account, transaction and branch data before producing management reports. This project answers five questions:
+---
+
+## Key findings
+
+These findings describe the synthetic dataset. Proposed actions have not been implemented or measured in a real business.
+
+| Finding | What it suggests |
+|---|---|
+| The branch network exceeded its revenue target by $209.0K overall. Quebec Sainte-Foy had the largest positive cumulative variance, approximately $344.2K. | Review individual branch shortfalls and target-achievement frequency; the network total can conceal uneven performance. |
+| 10 orphan accounts and 402 transactions with invalid account/customer relationships were excluded from reporting. | Investigate the relationship failures, retain exception records and rerun reconciliation after corrections. |
+| Mobile Push had the highest observed campaign response rate at 11.6%, compared with 10.1% overall. | Check audience mix, campaign costs and sample sizes before testing a change in channel allocation. |
+| Campaign responders recorded average spending uplift of $187.05, versus $17.28 for non-responders. | The difference is an observational association. A controlled experiment would help assess incremental campaign impact. |
+| Exponential smoothing produced a July 2026 revenue baseline of approximately $5.41M. | Use it as a simple comparison baseline, with further validation before relying on it for planning. |
+
+**Recommended next steps:** Investigate the excluded transactions and correct recoverable relationship issues before rerunning controls. Review branch shortfalls alongside branch size and target achievement, and test campaign-channel changes before reallocating budget.
+
+---
+
+## Business questions
 
 - Where are customers, balances and lending exposures concentrated?
 - Which branches are above or below revenue targets?
-- Which campaign channels show stronger response rates?
+- Which campaign channels have stronger observed response rates?
 - Which records should be excluded from reporting but retained for investigation?
 - What do statistical comparisons and a short-term revenue baseline suggest?
 
-I developed a workbook covering source profiling, Power Query cleaning, reconciliation, feature engineering, PivotTable analysis, statistical interpretation and executive reporting.
+---
 
 ## Dataset and scope
 
-**Reporting date:** June 30, 2026. Branch analysis covers **540 branch-month observations**.
+**Reporting date:** June 30, 2026
+**Branch analysis:** 540 branch-month observations
 
-| Raw dataset | Source rows |
+| Operational dataset | Source rows |
 |---|---:|
 | Customers | 768 |
 | Accounts | 1,287 |
@@ -39,19 +64,9 @@ I developed a workbook covering source profiling, Power Query cleaning, reconcil
 | Branch monthly performance | 540 |
 | **Total** | **10,766** |
 
-Branch, product and province lookup tables support relationship validation. Source rows include duplicates and records subsequently excluded from reporting; they are not unique-customer counts.
+Branch, product and province lookup tables support relationship validation. Source counts include duplicates and records subsequently excluded from reporting; they are not unique-customer counts.
 
-## Workflow
-
-1. **Define:** document business questions, table grain, keys and quality rules.
-2. **Profile:** identify duplicate IDs, missing values, inconsistent formats and relationship issues.
-3. **Clean:** use Power Query to standardize fields, validate lookups and remove documented duplicate copies.
-4. **Control:** separate raw, cleaned and reporting layers; retain exceptions while excluding invalid relationships from reporting.
-5. **Reconcile:** compare row counts and financial totals against documented adjustments.
-6. **Engineer:** create customer bands, account activity indicators, transaction summaries, lending risk indicators, card utilization, campaign metrics and branch variances.
-7. **Communicate:** build PivotTables, statistical analyses, a KPI dashboard and recommendations.
-
-Power Query supports repeatable preparation. Analysis ToolPak outputs are static and must be rerun after material source-data changes.
+---
 
 ## Data quality and reconciliation
 
@@ -61,15 +76,19 @@ Power Query supports repeatable preparation. Analysis ToolPak outputs are static
 | Passed with expected adjustment | 5 |
 | Controlled exceptions | 3 |
 | Failed | 0 |
-| **Total controls** | **26** |
+| **Total** | **26** |
 
-Customer rows decreased from **768 to 750** and transaction rows from **5,225 to 5,200**, removing **18 customer duplicates and 25 transaction duplicates**.
+**Duplicate treatment:** Customer rows decreased from 768 to 750, removing 18 duplicate rows. Transaction rows decreased from 5,225 to 5,200, removing 25 duplicate rows.
 
-Controls validate record counts, duplicate treatment, relationship integrity, expected exclusions and financial totals. The reporting layer excludes 10 orphan accounts and 402 transactions with invalid account/customer relationships.
+**Relationship checks:** The reporting layer excludes 10 orphan accounts and 402 transactions with invalid account/customer relationships. Exceptions remain documented for investigation.
 
-**Zero failed controls does not mean every source record is valid.** Three exception categories remain documented. These categories can overlap and should not be summed as unique affected-record counts.
+**Reconciliation:** Record counts and financial totals are compared against the expected effects of cleaning and reporting exclusions.
+
+Zero failed controls does not mean every source record is valid. Three exception categories remain controlled; these can overlap and should not be summed as unique affected-record counts.
 
 [View reconciliation checks](screenshots/reconciliation_checks.png)
+
+---
 
 ## Dashboard metrics
 
@@ -77,89 +96,92 @@ Controls validate record counts, duplicate treatment, relationship integrity, ex
 |---|---:|
 | Customers | 750 |
 | Reporting accounts | 1,277 |
-| Current account balance — CAD | $15.2M |
-| Absolute transaction volume — CAD | $18.6M |
-| Loan balance | $30.6M |
-| Credit card balance | $2.1M |
+| Current account balance | CAD $15.2M |
+| Absolute transaction volume | CAD $18.6M |
+| Loan balance | CAD $30.6M |
+| Credit card balance | CAD $2.1M |
+| Weighted card utilization | 33.8% |
 | Campaign response rate | 10.1% |
-| Branch revenue variance | +$209.0K |
-| Controlled exception categories | 3 |
+| Branch revenue variance | +CAD $209.0K |
 
-Monetary dashboard KPIs are presented in CAD. Account and transaction metrics use the documented CAD scope where multiple currencies exist. Transaction volume is absolute debit value plus absolute credit value—not net cash flow or revenue. Branch variance is actual revenue minus target revenue across the reporting period.
+**Metric definitions and scope:**
 
-Reconciliation totals can use different data layers and signed amounts, so they should not be compared directly with absolute dashboard transaction volume.
+- Transaction volume is the sum of absolute debit and credit values—not net cash flow or revenue.
+- Account and transaction metrics use the documented CAD scope where multiple currencies exist.
+- Branch revenue variance is actual revenue minus target revenue across the reporting period.
+- Reconciliation totals can use different data layers and signed amounts, so they are not directly comparable with absolute dashboard transaction volume.
 
-## Selected findings
-
-| Finding in the synthetic data | Proposed management response |
-|---|---|
-| Ontario represents 42.0% of customers | Review geographic concentration when planning customer coverage |
-| The Mass segment accounts for 42.4% of customers | Use segment profiles to inform product and campaign planning |
-| Weighted card utilization is 33.8% | Review utilization alongside delinquency indicators |
-| Mobile Push has the highest response rate, at 11.6% | Compare response and spending outcomes before reallocating resources |
-| Quebec Sainte-Foy has the largest positive cumulative revenue variance, approximately $344,206 | Compare variance with achievement frequency and branch context |
-| Three exception categories remain controlled | Preserve exclusions and rerun reconciliation at each refresh |
-
-These are analytical findings and recommendations, not measured improvements achieved by a real business.
+---
 
 ## Statistical analysis
 
-| Method | Evidence | Interpretation boundary |
+| Method | Result or application | Interpretation |
 |---|---|---|
-| Descriptive statistics and histogram | Strongly right-skewed transaction values | Investigate extreme values before treating them as errors |
-| Correlation | Associations among customer financial attributes | Correlation does not establish causation |
-| Multiple regression | Adjusted R² ≈ 0.932; 540 branch-month observations; target revenue is the only significant predictor in the fitted model | In-sample fit is not proof of forecast accuracy or causal impact |
-| Welch's t-test | Average recorded spending uplift: $187.05 for responders versus $17.28 for non-responders; p < 0.001 | Observational comparison, not a randomized campaign-effect estimate |
-| One-way ANOVA | Provincial differences: F(9, 530) = 36.660; p < 0.001 | Repeated branch observations weaken independence assumptions; pairwise comparisons need further testing |
-| Three-month moving average | Smoothed monthly revenue | Descriptive trend monitoring |
-| Exponential smoothing | July 2026 baseline ≈ $5.41M; historical MAPE ≈ 3.3% across 29 comparison periods | Historical one-period errors, not an independently held-out accuracy guarantee |
-| Rank and percentile | Cumulative branch revenue ranking | Does not adjust for branch size, costs or market potential |
+| Descriptive statistics and histogram | Strongly right-skewed transaction values | Investigate extreme values before treating them as errors. |
+| Correlation | Associations among customer financial attributes | Correlation does not establish causation. |
+| Multiple regression | Adjusted R² ≈ 0.932 across 540 branch-month observations; target revenue is the only statistically significant predictor in the fitted model | In-sample fit is not proof of forecast accuracy or causal impact. |
+| Welch's t-test | Average recorded spending uplift of $187.05 for responders versus $17.28 for non-responders; p < 0.001 | An observational comparison, not a randomized estimate of campaign effectiveness. |
+| One-way ANOVA | Provincial comparison: F(9, 530) = 36.660; p < 0.001 | Repeated branch observations weaken independence assumptions; pairwise comparisons require further testing. |
+| Three-month moving average | Smoothed monthly revenue | Supports descriptive trend monitoring. |
+| Exponential smoothing | July 2026 baseline ≈ $5.41M; historical MAPE ≈ 3.3% across 29 comparison periods | Historical one-period errors, not an independently held-out accuracy estimate. |
+| Rank and percentile | Cumulative branch revenue comparisons | Rankings do not adjust for branch size, costs or market potential. |
 
-The smoothing baseline does not explicitly model seasonality, structural changes or external drivers. Regression inference also warrants caution because observations repeat across branches over time.
+Regression and ANOVA require caution because observations repeat across branches over time. The smoothing baseline does not explicitly model seasonality, structural changes or external drivers.
 
-## Screenshots
+---
 
-### Finance KPI dashboard
+## How I built it
 
-[![Excel finance KPI dashboard showing balances, campaign response and branch performance](screenshots/dashboard.png)](screenshots/dashboard.png)
+1. **Defined the scope:** Documented business questions, table grain, keys and quality rules.
+2. **Profiled the sources:** Identified duplicates, missing values, inconsistent formats and relationship issues.
+3. **Prepared the data:** Used Power Query to standardize fields, validate lookups and remove documented duplicate copies.
+4. **Separated reporting from exceptions:** Maintained raw, cleaned and reporting layers while retaining invalid records for investigation.
+5. **Reconciled outputs:** Compared row counts and financial totals against documented adjustments.
+6. **Created analytical features:** Customer bands, account activity indicators, transaction summaries, lending indicators, card utilization, campaign metrics and branch variances.
+7. **Communicated findings:** Built PivotTables, statistical analyses, a KPI dashboard and an executive summary.
 
-### Supporting evidence
+Power Query transformations rerun when the queries are refreshed. Analysis ToolPak outputs are static and must be rerun after material source-data changes.
+
+---
+
+## Review the evidence
 
 | Screenshot | What to review |
 |---|---|
+| [Finance KPI dashboard](screenshots/dashboard.png) | Portfolio metrics and management reporting |
 | [Reconciliation checks](screenshots/reconciliation_checks.png) | Control outcomes, adjustments and exceptions |
 | [Executive summary](screenshots/executive_summary.png) | Findings, recommendations and methodology |
 | [Pivot analysis](screenshots/pivot_analysis.png) | Customer, product, channel, lending and branch comparisons |
 | [Statistical analysis](screenshots/toolpak_statistical_analysis.png) | Tests, models, smoothing and interpretation |
 
-Open the images for the full-resolution view.
+Open the images at full resolution to inspect the supporting tables.
 
-## Current presentation limitations
+---
 
-The screenshots preserve the current workbook output. Several charts include **Grand Total** alongside individual months, branches or segments. The transaction chart's final total creates an apparent spike that is not a monthly observation. Interpret the KPI cards and underlying tables separately from those chart artifacts.
+## Limitations and presentation notes
 
-Some executive-summary text is clipped, and long analysis screenshots require zooming. Removing totals from chart source ranges and re-exporting fully expanded report sections are presentation improvements still to complete.
+- **Synthetic data:** Findings demonstrate analytical methods and do not describe an actual bank.
+- **Observational comparisons:** Campaign-response differences do not establish campaign effectiveness.
+- **Repeated observations:** Branch-month regression and ANOVA may violate independence assumptions, making significance estimates unreliable.
+- **Forecasting scope:** The smoothing baseline requires further validation before operational use.
+- **Chart totals:** Some current charts include Grand Total alongside individual observations. The transaction chart's final total is not a monthly spike.
+- **Screenshot readability:** Some executive-summary text is clipped, and long analysis screenshots require zooming. Removing totals from chart source ranges and re-exporting expanded sections remain presentation improvements to complete.
 
-## Workbook organization
+---
 
-| Area | Workbook sections |
-|---|---|
-| Documentation | Scope, data dictionary, quality rules, source inventory, profiling and cleaning log |
-| Data preparation | Dataset-specific raw, profiled and cleaned sheets; reporting layers for accounts and transactions |
-| Validation | Reconciliation checks and documented exceptions |
-| Features | Customer, account, transaction, loan, card, campaign and branch features |
-| Analysis | Pivot analysis and ToolPak statistical analysis |
-| Reporting | Finance KPI dashboard, executive summary and skill coverage matrix |
+## Workbook access
 
-## Repository contents and access
+This repository contains `README.md` and five images in `screenshots/`. The full Excel workbook is not published.
 
-This repository includes **README.md** and five images in **screenshots/**. The full Excel workbook is intentionally not published.
+A workbook copy or walkthrough is available on request for an interview or technical review. Screenshots demonstrate outputs but do not make the formulas, transformations and calculations independently reproducible.
 
-A workbook walkthrough or copy can be requested for an interview or technical review. Screenshots demonstrate outputs but do not make the calculations and transformations independently reproducible.
+---
 
-## Author
+## About the author
 
-**Namarshi Palit**  
-[LinkedIn](https://www.linkedin.com/in/namarshi-palit-1a9534186) · [GitHub portfolio](https://github.com/namarshi-data)
+**Namarshi Palit**
+Data Analyst focused on financial reporting, business intelligence, data quality and reconciliation.
+
+[GitHub](https://github.com/namarshi-data) · [LinkedIn](https://www.linkedin.com/in/namarshi-palit-1a9534186) · namarshi.palit.official@gmail.com
 
 *Independent project with no affiliation to a Canadian bank or financial institution. No real customer or confidential banking data is included.*
