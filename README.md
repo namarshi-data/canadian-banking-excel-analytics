@@ -171,7 +171,7 @@ Open the images at full resolution to inspect the supporting tables.
 
 ## Workbook access
 
-This repository contains `README.md` and five images in `screenshots/`. The full Excel workbook is not published.
+This repository contains `README.md`, `LICENSE` and five images in `screenshots/`. The full Excel workbook is not published, and `.gitignore` blocks Excel files so it can't be committed by accident.
 
 A workbook copy or walkthrough is available on request for an interview or technical review. Screenshots demonstrate outputs but do not make the formulas, transformations and calculations independently reproducible.
 
