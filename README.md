@@ -17,7 +17,7 @@ Reliable reporting starts with knowing which records belong in the analysis and 
 | Business problem | Prepare reliable customer, account, transaction and branch data for financial and operational reporting. |
 | What I built | An Excel workflow covering profiling, cleaning, reconciliation, feature engineering, PivotTable analysis, statistical analysis and executive reporting. |
 | Validation results | 26 controls: 18 passed, five passed with documented adjustments, three controlled exceptions and zero failed. |
-| Tools | Microsoft Excel, Power Query, PivotTables, PivotCharts and Analysis ToolPak. |
+| Tools | Microsoft Excel: Power Query (33 queries), the Data Model with DAX measures, PivotTables and PivotCharts with slicers and a timeline, dynamic-array formulas (FILTER, UNIQUE, LET, LAMBDA, XLOOKUP) and the Analysis ToolPak. |
 | Available evidence | The full workbook in `workbook/`, plus dashboard, reconciliation, executive-summary and analysis screenshots. |
 
 ---
@@ -158,14 +158,12 @@ Open the images at full resolution to inspect the supporting tables.
 
 ---
 
-## Limitations and presentation notes
+## Limitations
 
 - **Synthetic data:** Findings demonstrate analytical methods and do not describe an actual bank.
 - **Observational comparisons:** Campaign-response differences do not establish campaign effectiveness.
 - **Repeated observations:** Branch-month regression and ANOVA may violate independence assumptions, making significance estimates unreliable.
 - **Forecasting scope:** The smoothing baseline requires further validation before operational use.
-- **Chart totals:** Some current charts include Grand Total alongside individual observations. The transaction chart's final total is not a monthly spike.
-- **Screenshot readability:** Some executive-summary text is clipped, and long analysis screenshots require zooming. Removing totals from chart source ranges and re-exporting expanded sections remain presentation improvements to complete.
 
 ---
 
