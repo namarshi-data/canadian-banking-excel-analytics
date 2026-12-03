@@ -4,7 +4,7 @@ An Excel analytics workbook that transforms 10,766 rows of synthetic banking dat
 
 **7 operational datasets · 43 duplicate rows removed · 26 reconciliation controls**
 
-> Independent portfolio project using fictional Canadian banking data. Results describe the synthetic dataset, not a real bank. This repository contains documentation and screenshots; the full workbook is available on request.
+> Independent portfolio project using fictional Canadian banking data. Results describe the synthetic dataset, not a real bank. This repository contains the full workbook, documentation and screenshots.
 
 ---
 
@@ -18,7 +18,7 @@ Reliable reporting starts with knowing which records belong in the analysis and 
 | What I built | An Excel workflow covering profiling, cleaning, reconciliation, feature engineering, PivotTable analysis, statistical analysis and executive reporting. |
 | Validation results | 26 controls: 18 passed, five passed with documented adjustments, three controlled exceptions and zero failed. |
 | Tools | Microsoft Excel, Power Query, PivotTables, PivotCharts and Analysis ToolPak. |
-| Available evidence | Dashboard, reconciliation, executive-summary and analysis screenshots. Workbook walkthrough or copy available on request. |
+| Available evidence | The full workbook in `workbook/`, plus dashboard, reconciliation, executive-summary and analysis screenshots. |
 
 ---
 
@@ -171,9 +171,9 @@ Open the images at full resolution to inspect the supporting tables.
 
 ## Workbook access
 
-This repository contains `README.md`, `LICENSE` and five images in `screenshots/`. The full Excel workbook is not published, and `.gitignore` blocks Excel files so it can't be committed by accident.
+The full workbook is [`workbook/canadian_banking_excel_analytics.xlsx`](workbook/canadian_banking_excel_analytics.xlsx). All of its data is synthetic, so it can be shared openly.
 
-A workbook copy or walkthrough is available on request for an interview or technical review. Screenshots demonstrate outputs but do not make the formulas, transformations and calculations independently reproducible.
+Download it and open it in Microsoft Excel to inspect the Power Query steps, formulas, PivotTables, reconciliation controls and Analysis ToolPak outputs behind every figure in this README.
 
 ---
 
