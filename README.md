@@ -106,7 +106,7 @@ Zero failed controls does not mean every source record is valid. Three exception
 
 **Metric definitions and scope:**
 
-- Transaction volume is the sum of absolute debit and credit values—not net cash flow or revenue.
+- Transaction volume is the sum of absolute debit and credit values, not net cash flow or revenue.
 - Account and transaction metrics use the documented CAD scope where multiple currencies exist.
 - Branch revenue variance is actual revenue minus target revenue across the reporting period.
 - Reconciliation totals can use different data layers and signed amounts, so they are not directly comparable with absolute dashboard transaction volume.
