@@ -6,6 +6,8 @@ An Excel analytics workbook that transforms 10,766 rows of synthetic banking dat
 
 > Independent portfolio project using fictional Canadian banking data. Results describe the synthetic dataset, not a real bank. This repository contains the full workbook, documentation and screenshots.
 
+**[One-page case study](docs/case_study.md):** total revenue beat target by $209K, yet 8 of 18 branches missed theirs.
+
 <p align="center">
   <a href="screenshots/dashboard.png"><img src="screenshots/dashboard.png" width="560" alt="Excel finance KPI dashboard with nine KPI cards, slicers and charts for customers, transactions, campaigns and branch revenue"></a>
   <br><em>Finance KPI dashboard (click to enlarge). More screenshots under <a href="#review-the-evidence">Review the evidence</a>.</em>
@@ -33,7 +35,7 @@ These findings describe the synthetic dataset. Proposed actions have not been im
 
 | Finding | What it suggests |
 |---|---|
-| The branch network exceeded its revenue target by $209.0K overall, but 8 of 18 branches finished below their cumulative targets (PVT-07 in `24_PIVOT_ANALYSIS` lists each branch's target, actual revenue and variance). Quebec Sainte-Foy had the largest positive cumulative variance (about $344.2K) and Toronto Downtown the largest shortfall (about $212.8K). | Review individual branch shortfalls and target-achievement frequency; the network total can conceal uneven performance. |
+| The branch network exceeded its revenue target by $209.0K overall, but 8 of 18 branches finished below their cumulative targets (PVT-07 in `24_PIVOT_ANALYSIS` lists each branch's target, actual revenue and variance). Quebec Sainte-Foy had the largest positive cumulative variance (about $344.2K) and Toronto Downtown the largest shortfall (about $212.8K). Toronto Downtown missed its monthly target in 21 of 30 months, including eight in a row from February to September 2025 ([persistence check](docs/branch_persistence_check.md)). | Review individual branch shortfalls and target-achievement frequency; the network total can conceal uneven performance. |
 | 10 orphan accounts and 402 transactions with invalid account/customer relationships were excluded from reporting. | Investigate the relationship failures, retain exception records and rerun reconciliation after corrections. |
 | Mobile Push had the highest observed campaign response rate at 11.6%, compared with 10.1% overall. | Check audience mix, campaign costs and sample sizes before testing a change in channel allocation. |
 | Campaign responders recorded average spending uplift of $187.05, versus $17.28 for non-responders. | The difference is an observational association. A controlled experiment would help assess incremental campaign impact. |
