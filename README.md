@@ -28,7 +28,7 @@ These findings describe the synthetic dataset. Proposed actions have not been im
 
 | Finding | What it suggests |
 |---|---|
-| The branch network exceeded its revenue target by $209.0K overall. Quebec Sainte-Foy had the largest positive cumulative variance, approximately $344.2K. | Review individual branch shortfalls and target-achievement frequency; the network total can conceal uneven performance. |
+| The branch network exceeded its revenue target by $209.0K overall, but 8 of 18 branches finished below their cumulative targets (PVT-07 in `24_PIVOT_ANALYSIS` lists each branch's target, actual revenue and variance). Quebec Sainte-Foy had the largest positive cumulative variance (about $344.2K) and Toronto Downtown the largest shortfall (about $212.8K). | Review individual branch shortfalls and target-achievement frequency; the network total can conceal uneven performance. |
 | 10 orphan accounts and 402 transactions with invalid account/customer relationships were excluded from reporting. | Investigate the relationship failures, retain exception records and rerun reconciliation after corrections. |
 | Mobile Push had the highest observed campaign response rate at 11.6%, compared with 10.1% overall. | Check audience mix, campaign costs and sample sizes before testing a change in channel allocation. |
 | Campaign responders recorded average spending uplift of $187.05, versus $17.28 for non-responders. | The difference is an observational association. A controlled experiment would help assess incremental campaign impact. |
@@ -106,7 +106,7 @@ Zero failed controls does not mean every source record is valid. Three exception
 
 **Metric definitions and scope:**
 
-- Transaction volume is the sum of absolute debit and credit values, not net cash flow or revenue.
+- Transaction volume is the sum of absolute debit and credit values—not net cash flow or revenue.
 - Account and transaction metrics use the documented CAD scope where multiple currencies exist.
 - Branch revenue variance is actual revenue minus target revenue across the reporting period.
 - Reconciliation totals can use different data layers and signed amounts, so they are not directly comparable with absolute dashboard transaction volume.
