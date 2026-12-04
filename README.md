@@ -6,6 +6,11 @@ An Excel analytics workbook that transforms 10,766 rows of synthetic banking dat
 
 > Independent portfolio project using fictional Canadian banking data. Results describe the synthetic dataset, not a real bank. This repository contains the full workbook, documentation and screenshots.
 
+<p align="center">
+  <a href="screenshots/dashboard.png"><img src="screenshots/dashboard.png" width="560" alt="Excel finance KPI dashboard with nine KPI cards, slicers and charts for customers, transactions, campaigns and branch revenue"></a>
+  <br><em>Finance KPI dashboard (click to enlarge). More screenshots under <a href="#review-the-evidence">Review the evidence</a>.</em>
+</p>
+
 ---
 
 ## At a glance
