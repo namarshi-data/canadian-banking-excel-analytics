@@ -2,7 +2,7 @@
 
 **Question:** are branch revenue shortfalls persistent, or the result of a few bad months?
 
-The [case study](case_study.md) reports that Toronto Downtown missed its monthly revenue target in 21 of 30 months, including eight months in a row. This page shows where those figures come from.
+The [case study](case_study.pdf) reports that Toronto Downtown missed its monthly revenue target in 21 of 30 months, including eight months in a row. This page shows where those figures come from.
 
 ## Source and method
 

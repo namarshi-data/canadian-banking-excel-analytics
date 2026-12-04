@@ -6,7 +6,7 @@ An Excel analytics workbook that transforms 10,766 rows of synthetic banking dat
 
 > Independent portfolio project using fictional Canadian banking data. Results describe the synthetic dataset, not a real bank. This repository contains the full workbook, documentation and screenshots.
 
-**[One-page case study](docs/case_study.md):** total revenue beat target by $209K, yet 8 of 18 branches missed theirs by a combined $1.06M.
+**[One-page case study](docs/case_study.pdf):** total revenue beat target by $209K, yet 8 of 18 branches missed theirs by a combined $1.06M.
 
 <p align="center">
   <a href="screenshots/dashboard.png"><img src="screenshots/dashboard.png" width="560" alt="Excel finance KPI dashboard with nine KPI cards, slicers and charts for customers, transactions, campaigns and branch revenue"></a>
