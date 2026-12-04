@@ -1,11 +1,9 @@
-# When Overall Revenue Hides Branch Underperformance
+<a href="case_study.pdf"><img src="images/case_study_page.png" alt="When Overall Revenue Hides Branch Underperformance. $1.06M in shortfalls at 8 of 18 branches, hidden inside a revenue total that beat target by $209K. Portfolio case study using synthetic Canadian banking data." width="100%"></a>
 
-*Portfolio case study using synthetic Canadian banking data*  
-Namarshi Palit · Data Analyst · December 2026
+[Open the PDF](case_study.pdf) · [Back to the project](../README.md)
 
-> **8 of 18** branches missed their cumulative revenue targets, while total revenue beat target by \$209K
-
-[Download the one-page PDF](case_study.pdf) · [Back to the project](../README.md)
+<details>
+<summary><b>Text version</b></summary>
 
 ## Business problem
 
@@ -21,23 +19,24 @@ I prepared reporting data using Power Query, applied reconciliation controls and
 
 ## What I found
 
-<img src="images/case_study_chart.png" width="460" alt="Diverging bar chart of cumulative revenue variance for 18 branches, with months above target out of 30. Ten branches are above target and eight below." />
+<img src="images/case_study_chart.png" width="560" alt="Diverging bar chart of cumulative revenue variance for 18 branches, with months above target out of 30. Ten branches are above target and eight below." />
 
 - Total revenue exceeded target by \$208,977.99.
+- Eight of 18 branches missed their cumulative targets by a combined \$1.06M; the other ten exceeded theirs by \$1.26M.
 - Only 271 of 540 branch-months (50.2%) beat target.
 - Quebec Sainte-Foy had the largest positive variance (about \$344K) and Toronto Downtown the largest negative (about \$213K).
 - Toronto Downtown and Winnipeg Portage fell short by almost the same amount, but Toronto Downtown missed target in 21 of 30 months, including 8 in a row.
 
-Cumulative variance identified where shortfalls occurred; monthly achievement showed how frequently branches exceeded target.
+## Decision supported & expected benefit
+
+Branch operations can prioritize investigation of the eight branches below cumulative target, starting with Toronto Downtown’s repeated misses. Finance can show both the \$209K net surplus and \$1.06M in below-target branch variances.
 
 ## Recommended action
 
 Review the eight below-target branches using cumulative variance, monthly consistency and branch context together. Investigate target assumptions, branch size and local conditions before drawing conclusions about management performance. Use stronger-performing branches as comparison cases, while checking whether their results reflect repeatable practices or different operating conditions. **How I’d measure it:** monitor later target achievement alongside documented reasons for shortfalls.
 
-## Business value demonstrated
-
-The analysis reveals underperformance hidden by an aggregate KPI and supports a more focused branch review. It demonstrates a decision-support process; it does not claim that the dashboard increased revenue.
-
 ## Limitations
 
-The data is synthetic. Revenue variance is not profit, and the analysis does not establish the causes of branch differences.
+The data is synthetic. Revenue variance is not profit, the analysis does not establish the causes of branch differences, and it does not claim the dashboard increased revenue.
+
+</details>
